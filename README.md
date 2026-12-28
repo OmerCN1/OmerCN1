@@ -1,104 +1,79 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:6A3FBF,100:8A63D2&section=header" width="100%" />
+  <a href="https://omerunlu.com"><img src="./assets/hero.svg" alt="Omer Unlu" width="100%"></a>
 </p>
 
-<h1 align="center">Ömer Ünlü</h1>
+### I'm Ömer, a software engineering student learning AI by building with it.
 
-<p align="center">
-  <b>Software Engineering Student &nbsp;·&nbsp; Web & AI Developer</b>
+Final year at Doğuş University in Istanbul. I build AI agents, computer vision tools and the interfaces people use them through. I also lead the web team of our campus Google Developer Group.
+
+**I'm looking for a software or AI engineering internship, on site in Istanbul or remote.**
+
+<p>
+  <a href="https://omerunlu.com"><img src="./assets/btn-portfolio.svg" alt="Portfolio" height="42"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/omercanunlu/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" height="42"></a>&nbsp;
+  <a href="mailto:contact@omerunlu.com"><img src="./assets/btn-email.svg" alt="Email me" height="42"></a>
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=8A63D2&center=true&vCenter=true&width=620&lines=Building+web+apps+and+AI-powered+tools;React+%E2%80%A2+TypeScript+%E2%80%A2+Python+%E2%80%A2+LangGraph;Always+learning%2C+always+shipping." />
-</p>
+## Selected work
 
-<p align="center">
-  <a href="https://omerunlu.com"><img src="https://img.shields.io/badge/Portfolio-omerunlu.com-8A63D2?style=flat-square&logo=vercel&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/omercanunlu/"><img src="https://img.shields.io/badge/LinkedIn-omercanunlu-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:omercnunlu@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=OMERCN1&color=6A3FBF&style=flat-square&label=Profile+Views" />
-</p>
-
-<br/>
-
-## About Me
-
-I'm a 4th-year Software Engineering student at **Doğuş University**, based in **Istanbul, Türkiye**. I enjoy turning ideas into polished, product-driven applications, from interactive web experiences to AI-powered developer tools, and I care about building things that help people and businesses grow.
-
-```dart
-class Omer {
-  final String role      = 'Software Engineering Student';
-  final String school    = 'Doğuş University (4th year)';
-  final String location  = 'Istanbul, Türkiye';
-
-  final List<String> focus = ['Web Development', 'AI Agents & LLM Tooling', 'Interactive & 3D UI'];
-  final List<String> daily = ['TypeScript', 'React', 'Vite', 'Tailwind', 'Python', 'FastAPI', 'LangGraph', 'Supabase'];
-
-  String get motto => 'Always learning, always shipping.';
-}
-```
-
-<br/>
-
-## Featured Projects
-
-<p align="center">
-  <a href="https://github.com/OMERCN1/orod-security-lab"><img src="https://github-readme-stats.shion.dev/api/pin/?username=OMERCN1&repo=orod-security-lab&theme=midnight-purple&description_lines_count=3" width="49%" /></a>
-  <a href="https://github.com/OMERCN1/photo-3d-studio"><img src="https://github-readme-stats.shion.dev/api/pin/?username=OMERCN1&repo=photo-3d-studio&theme=midnight-purple&description_lines_count=3" width="49%" /></a>
-  <br/>
-  <a href="https://github.com/OMERCN1/TypeStrike"><img src="https://github-readme-stats.shion.dev/api/pin/?username=OMERCN1&repo=TypeStrike&theme=midnight-purple&description_lines_count=3" width="49%" /></a>
-  <a href="https://github.com/OMERCN1/mostar-guide"><img src="https://github-readme-stats.shion.dev/api/pin/?username=OMERCN1&repo=mostar-guide&theme=midnight-purple&description_lines_count=3" width="49%" /></a>
-</p>
-
-<br/>
-
-## Tech Stack
-
-<table align="center">
+<table>
   <tr>
-    <td align="center" width="180"><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=c,cs,cpp,js,ts,java,php,py,dart&theme=dark" /></td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/OMERCN1/orod-security-lab"><img src="./assets/orod.webp" alt="OROD scanning a sample repository, from the first finding to an approved draft pull request" width="100%"></a>
+      <h3><a href="https://github.com/OMERCN1/orod-security-lab">OROD Security Lab</a></h3>
+      <p>A team of AI agents that finds security holes in Python code, fixes them, and asks you before anything is published. With a local model it fixes <b>15 of the 17 fixable cases</b> in its own test set.</p>
+      <p><code>Python</code> <code>LangGraph</code> <code>Ollama</code> <code>FastAPI</code> <code>React</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/OMERCN1/stuckpoint"><img src="./assets/stuckpoint.webp" alt="Stuckpoint replaying a run in which a persona presses a dead button again and again" width="100%"></a>
+      <h3><a href="https://github.com/OMERCN1/stuckpoint">Stuckpoint</a></h3>
+      <p>AI personas try a task on your website in a real browser, and you watch where they get stuck. One sees the page blurred, another runs out of patience after 10 steps.</p>
+      <p><code>Python</code> <code>Playwright</code> <code>FastAPI</code> <code>Ollama</code></p>
+    </td>
   </tr>
   <tr>
-    <td align="center"><b>Frontend & Mobile</b></td>
-    <td><img src="https://skillicons.dev/icons?i=html,css,react,nextjs,flutter,tailwind,threejs,vite&theme=dark" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Backend & Databases</b></td>
-    <td><img src="https://skillicons.dev/icons?i=fastapi,laravel,mysql,supabase,sqlite,firebase&theme=dark" /></td>
-  </tr>
-  <tr>
-    <td align="center"><b>Tools & Platforms</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,gcp,vercel,netlify,unity&theme=dark" /></td>
+    <td width="50%" valign="top">
+      <a href="https://budget-assist.vercel.app/?demo"><img src="./assets/budgetassist.webp" alt="BudgetAssist landing page" width="100%"></a>
+      <h3><a href="https://github.com/OMERCN1/BudgetAssist">BudgetAssist</a></h3>
+      <p>Photograph a receipt and a language model reads it into your budget. The same app suggests categories and has a coach you can talk to. <a href="https://budget-assist.vercel.app/?demo"><b>Try the demo</b></a>, no account needed.</p>
+      <p><code>React</code> <code>Vite</code> <code>Supabase</code> <code>Groq</code></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://mostar-guide-nine.vercel.app"><img src="./assets/mostar.webp" alt="Visit Mostar opening screen with the Old Bridge" width="100%"></a>
+      <h3><a href="https://github.com/OMERCN1/mostar-guide">Visit Mostar</a></h3>
+      <p>A scroll-driven guide to Mostar in English, Turkish and Bosnian, built without a framework. <a href="https://mostar-guide-nine.vercel.app"><b>Open the site</b></a>.</p>
+      <p><code>JavaScript</code> <code>GSAP</code> <code>Lenis</code> <code>Vite</code></p>
+    </td>
   </tr>
 </table>
 
-<br/>
+**More projects**
 
-## GitHub Stats
+- [DolabımAI](https://github.com/DolabimAI/ml): photograph your wardrobe and get outfit suggestions. A five-person research project; I wrote the recommendation engine.
+- [HandDraw](https://github.com/OMERCN1/gesture-drawing-app): draw over your webcam feed with hand gestures, using MediaPipe and OpenCV.
+- [Photo 3D Studio](https://github.com/OMERCN1/photo-3d-studio): turn any photo into an interactive 3D scene in the browser.
+- [TypeStrike](https://github.com/OMERCN1/TypeStrike): a CS2-themed typing game where you race the C4 timer. [Play it](https://type-strike-mu.vercel.app).
 
-<p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=OMERCN1&theme=midnight-purple&show_icons=true&hide_border=true&include_all_commits=false&count_private=false" height="170" />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=OMERCN1&theme=midnight-purple&hide_border=true&layout=compact&langs_count=8" height="170" />
-</p>
+## Experience
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=OMERCN1&theme=midnight-purple&hide_border=true" />
-</p>
+- **GDG on Campus Doğuş University**, Web Team Lead · Sept 2026 to now<br>Leading the community website; core team member since October 2025.
+- **Ada Shipyard**, Software Engineer Intern · July to Sept 2026<br>Built ERP reporting modules and added interactive ECharts visualizations.
+- **Macellan Yazılım**, Software Engineering Intern · July to Aug 2025<br>Developed backend modules with Laravel and MySQL.
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/OMERCN1/OMERCN1/output/github-contribution-grid-snake-dark.svg" width="100%" />
-</p>
+## Tools
 
-<br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tools-dark.svg">
+  <img src="./assets/tools-light.svg" alt="Python, FastAPI, OpenCV, React, TypeScript, JavaScript, Tailwind CSS, Three.js, Vite, Supabase, MySQL, Firebase, Laravel, Flutter, Docker, Git" width="100%">
+</picture>
 
-## Let's Connect
+<br>
 
-<p align="center">
-  Open to collaboration, internships and interesting product ideas.<br/>
-  The fastest way to reach me is by <a href="mailto:omercnunlu@gmail.com">email</a> or on <a href="https://linkedin.com/in/omercanunlu/">LinkedIn</a>.
-</p>
+Also LangGraph, Ollama, MediaPipe, Playwright, GSAP, Java, C# and C++.
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=0:6A3FBF,100:8A63D2" width="100%" />
-</p>
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OMERCN1/OMERCN1/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/OMERCN1/OMERCN1/output/github-contribution-grid-snake.svg" alt="Snake eating my GitHub contributions" width="100%">
+</picture>
