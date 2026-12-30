@@ -25,7 +25,7 @@ Final year at Doğuş University in Istanbul. I build AI agents, computer vision
       <p><code>Python</code> <code>LangGraph</code> <code>Ollama</code> <code>FastAPI</code> <code>React</code></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/OMERCN1/stuckpoint"><img src="./assets/stuckpoint.webp" alt="Stuckpoint replaying a run in which a persona presses a dead button again and again" width="100%"></a>
+      <a href="https://github.com/OMERCN1/stuckpoint"><img src="./assets/stuckpoint.webp" alt="Stuckpoint replaying a run in which two personas press “Book table” again and again, because the answer appears outside the window" width="100%"></a>
       <h3><a href="https://github.com/OMERCN1/stuckpoint">Stuckpoint</a></h3>
       <p>AI personas try a task on your website in a real browser, and you watch where they get stuck. One sees the page blurred, another runs out of patience after 10 steps.</p>
       <p><code>Python</code> <code>Playwright</code> <code>FastAPI</code> <code>Ollama</code></p>
